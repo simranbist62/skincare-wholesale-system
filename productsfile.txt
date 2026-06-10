@@ -1,0 +1,6 @@
+Vitamin C Serum, Garnier,200,1000, France
+Skin Cleanser, Cetaphil,96,280, Switzerland
+Sunscreen, Aqualogica,200,700, India
+Moisturizer, CeraVe,300, 800, USA
+Toner, Plum,250,400, India
+Serum, Anua,270,1100, Korea
